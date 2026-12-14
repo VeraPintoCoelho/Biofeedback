@@ -877,6 +877,69 @@
 
     .testimonial-card.featured .source-label { color: rgba(255,255,255,0.6); }
 
+    /* ── GOOGLE REVIEWS ── */
+    .google-reviews {
+      margin-top: 3.5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .google-reviews-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .google-rating {
+      font-size: 1rem;
+      color: #F5A623;
+      letter-spacing: 1px;
+    }
+
+    .google-rating strong {
+      color: var(--text-primary);
+      letter-spacing: normal;
+      margin-left: 0.4rem;
+    }
+
+    .google-reviews-header p {
+      margin-top: 0.25rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .google-reviews-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .google-reviews-link:hover { text-decoration: underline; }
+
+    .google-reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .google-review-preview {
+      background: white;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-card);
+    }
+
+    .google-review-preview img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
     /* ── FAQ ── */
     .faq { background: var(--white); }
 
@@ -1343,6 +1406,8 @@
 
       .testimonials-grid { grid-template-columns: 1fr; }
       .testimonial-card.featured { grid-column: span 1; }
+      .google-reviews-grid { grid-template-columns: 1fr; }
+      .google-reviews-header { align-items: flex-start; }
 
       .faq-grid { grid-template-columns: 1fr; }
 
@@ -1363,6 +1428,9 @@
       .benefits-grid { grid-template-columns: 1fr; }
 
       .hero-sub { font-size: 1rem; }
+
+      .google-reviews { margin-top: 2.5rem; padding-top: 2rem; }
+      .google-reviews-header { flex-direction: column; gap: 0.75rem; }
 
       .footer-top { grid-template-columns: 1fr; }
       .footer-disclaimer { grid-column: span 1; }
@@ -1792,6 +1860,36 @@
             <div class="author-name">Afonso Braga</div>
             <div class="author-detail">Cliente</div>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="google-reviews">
+      <div class="google-reviews-header">
+        <div>
+          <div class="google-rating">★★★★★ <strong>5,0 no Google</strong></div>
+          <p>Avaliações reais de clientes</p>
+        </div>
+
+        <a href="https://g.page/r/Cc70jg1uCavKEAE/review"
+           target="_blank"
+           rel="noopener"
+           class="google-reviews-link">
+          Ver mais avaliações →
+        </a>
+      </div>
+
+      <div class="google-reviews-grid">
+        <div class="google-review-preview">
+          <img src="avaliacao-google-petra.webp"
+               alt="Avaliação Google de Petra Van de Velde sobre sessões de Biofeedback"
+               loading="lazy">
+        </div>
+
+        <div class="google-review-preview">
+          <img src="avaliacao-google-teresa.webp"
+               alt="Avaliação Google de Teresa Bazaliza sobre sessões de Biofeedback"
+               loading="lazy">
         </div>
       </div>
     </div>
